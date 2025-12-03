@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio de Ethan Le Goff - Étudiant BTS SIO option SISR, axé sur les systèmes et réseaux.">
+    <title>Portfolio - Ethan Le Goff</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- FOND ANIMÉ CANVAS -->
+    <canvas id="animated-background"></canvas>
+
+    <!-- OVERLAY DU MENU MOBILE -->
+    <div id="mobile-menu-overlay" aria-hidden="true">
+        <nav aria-label="Navigation principale mobile">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#a-propos">Parcours SISR</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a class="btn btn--primary" href="#contact" style="margin-top: 2.5rem;">Me contacter</a></li>
+            </ul>
+        </nav>
+    </div>
+    
+    <!-- HEADER/NAVIGATION FIXE VERTICALE -->
+    <header id="main-header">
+        
+        <div class="logo">
+            <!-- Logo adapté à la structure verticale avec icônes thème -->
+           <div class="logo">&lt; / &gt;</div>
+            <span class="logo-text">Ethan.Dev</span> 
+        </div>
+        
+        <!-- Navigation Verticale par Icônes -->
+        <nav id="navigation-menu" aria-label="Navigation principale">
+            <ul>
+                <!-- Icônes + Labels de survol -->
+                <li>
+                    <a href="#accueil" title="Accueil">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-label">Accueil</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#projets" title="Projets">
+                        <i class="fas fa-laptop-code"></i>
+                        <span class="nav-label">Projets</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#a-propos" title="Mon Parcours SISR">
+                        <i class="fas fa-server"></i>
+                        <span class="nav-label">Parcours SISR</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact" title="Contact">
+                        <i class="fas fa-envelope"></i>
+                        <span class="nav-label">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Actions : Thème -->
+        <div class="header-actions">
+            <!-- BOUTON THÈME -->
+            <button id="theme-toggle-btn" class="theme-toggle" aria-label="Basculer le mode clair/sombre">
+                <i class="fas fa-sun"></i>
+            </button>
+            
+            <!-- BOUTON BURGER (Mobile - Masqué sur Desktop) -->
+            <button class="menu-toggle" aria-controls="mobile-menu-overlay" aria-expanded="false" aria-label="Ouvrir le menu mobile">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main id="accueil" class="container-left">
+        <!-- Section Hero (Contenu SIO SISR) -->
+        <section class="hero">
+            <h1>Salut, je suis <span class="accent">Ethan Le Goff</span></h1>
+            <p class="lead">
+                Étudiant en première année de <strong>BTS SIO option SISR</strong>. Je me spécialise dans l'administration des systèmes, les réseaux et la mise en place d'infrastructures informatiques <strong>fiables</strong> et <strong>sécurisées</strong>.
+            </p>
+            
+            <!-- CONTENEUR FLEX POUR BOUTONS ET BULLE -->
+            <div class="hero-interaction-group">
+                <div class="hero-actions">
+                    <a class="btn btn--primary" href="#projets">Découvrir mes projets</a>
+                    <a class="btn" href="#a-propos">Mon parcours SISR</a>
+                </div>
+                
+                <!-- NOUVEL ÉLÉMENT : BULLE DE DISPONIBILITÉ -->
+                <div class="status-bubble">
+                    <span class="status-indicator"></span>
+                    Disponible pour un stage
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Section Projets (Contenu SIO SISR) -->
+        <section id="projets" class="section">
+            <h2 class="section__title">Mes Réalisations Techniques</h2>
+            <div class="grid">
+                <!-- Projet 1 : Serveur Linux -->
+                <article class="card">
+                    <div class="card__media">
+                         <img src="https://placehold.co/600x400/222/fff?text=Serveur+Linux" alt="Illustration de Serveur Linux">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Installation et Administration de Serveur Linux</h3>
+                        <p class="card__text">Configuration complète d'un serveur Debian/Ubuntu (Apache/Nginx, SSH, FTP) et mise en place des mécanismes de sauvegarde (scripting Shell).</p>
+                        <div class="card__actions">
+                            <a class="btn btn--primary" href="#">Détails techniques</a>
+                            <a class="btn" href="#">Dépôt Git</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Projet 2 : Active Directory -->
+                <article class="card">
+                    <div class="card__media">
+                         <img src="https://placehold.co/600x400/333/fff?text=Active+Directory" alt="Illustration de l'Active Directory">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Déploiement et Gestion de Domaine (Active Directory)</h3>
+                        <p class="card__text">Mise en place d'une infrastructure Active Directory sous Windows Server : gestion des utilisateurs, des groupes, et application des GPO de sécurité.</p>
+                        <div class="card__actions">
+                            <a class="btn btn--primary" href="#">Schéma d'architecture</a>
+                            <a class="btn" href="#">Rapport de projet</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Projet 3 : Virtualisation et Sécurité Réseau -->
+                <article class="card">
+                    <div class="card__media">
+                         <img src="https://placehold.co/600x400/444/fff?text=Reseau+Securise" alt="Illustration de Réseau Sécurisé">
+                    </div>
+                    <div class="card__body">
+                        <h3 class="card__title">Virtualisation, Segmentation et Pare-feu</h3>
+                        <p class="card__text">Installation d'un environnement de virtualisation (VMware/VirtualBox), configuration de VLANs et mise en service d'un firewall (pfSense/iptables) pour la sécurité réseau.</p>
+                        <div class="card__actions">
+                            <a class="btn btn--primary" href="#">Plan de déploiement</a>
+                            <a class="btn" href="#">Documentation</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section À Propos (Contenu SIO SISR simplifié) -->
+        <section id="a-propos" class="section about">
+            <h2 class="section__title">Mon Parcours BTS SIO SISR</h2>
+            <div class="about__content">
+                <div class="about__text">
+                    <h3>Présentation de mon parcours et de mes objectifs</h3>
+                    <p>
+                        Actuellement en <strong>première année de BTS SIO, option SISR</strong> (Solutions d'Infrastructure, Systèmes et Réseaux).
+                        Je me concentre sur l'acquisition des bases en administration systèmes, architecture réseau et cybersécurité. Mon ambition est de devenir un **Administrateur Systèmes et Réseaux** performant, garant de la fiabilité et de la performance du Système d'Information.
+                    </p>
+                    
+                    <h3>Ce que je sais faire actuellement</h3>
+                    <p>Mes compétences techniques actuelles incluent :</p>
+                    <ul class="tags">
+                        <li>Administration Linux (commandes de base, gestion des services et des utilisateurs)</li>
+                        <li>Scripting Shell / Bash (automatisation de tâches d'exploitation)</li>
+                        <li>Fondamentaux Réseaux (protocoles TCP/IP, adressage IP, sous-réseaux)</li>
+                        <li>Installation et Configuration d'Environnements Virtuels (VMware/VirtualBox/Proxmox)</li>
+                        <li>Bases de Windows Server et de la gestion de domaine (Active Directory)</li>
+                        <li>Mise en place de solutions de surveillance (Supervision réseau)</li>
+                        <li>Initiation à PowerShell et Python pour l'automatisation avancée</li>
+                    </ul>
+
+                    <p style="margin-top: 1.5rem;">
+                        Je recherche activement un stage ou une alternance dans une entreprise dynamique pour mettre ces acquis en pratique et consolider mon expérience terrain.
+                    </p>
+                </div>
+                <div class="about__media" aria-hidden="true">
+                    <img src="https://placehold.co/400x400/111/fff?text=SISR+Student" alt="Illustration d'un étudiant en infrastructure réseau" style="border-radius: var(--radius); width: 100%;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section">
+            <h2 class="section__title">Contact</h2>
+            <form class="contact" action="#" method="post">
+                <div class="field">
+                    <label for="nom">Nom</label>
+                    <input id="nom" name="nom" type="text" placeholder="Votre nom" required />
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="votre@email.com" required />
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Proposition de stage, alternance ou collaboration ?" required></textarea>
+                </div>
+                <button class="btn btn--primary" type="submit">Envoyer le message</button>
+            </form>
+
+            <div class="socials">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- BOÎTE DE DIALOGUE MODALE POUR LES MENTIONS LÉGALES -->
+    <dialog id="legal-modal" class="legal-modal">
+        <button id="close-legal-modal" aria-label="Fermer la fenêtre modale">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <h2>Mentions Légales</h2>
+        <div class="legal__content">
+            <h3>Informations Générales</h3>
+            <p>Ce site est le portfolio personnel de <strong>Ethan Le Goff</strong>, étudiant en BTS SIO option SISR.</p>
+            
+            <h3>Contact</h3>
+            <p>
+                Pour toute question relative à ce site ou pour des opportunités professionnelles :<br>
+                Email : [Votre Email Personnel]<br>
+                Statut : Étudiant
+            </p>
+            
+            <h3>Hébergement</h3>
+            <p>
+                Ce site est hébergé via l'environnement [Nom de l'Hébergeur si connu, sinon laisser générique].
+                Les informations personnelles recueillies via le formulaire de contact sont destinées uniquement à Ethan Le Goff et ne sont ni stockées de manière persistante ni transmises à des tiers.
+            </p>
+        </div>
+    </dialog>
+
+    <!-- FOOTER MIS À JOUR AVEC LE BOUTON MODAL -->
+    <footer class="footer container-left">
+        <p>© <span id="year"></span> Ethan Le Goff – Tous droits réservés. 
+            <!-- NOUVEAU BOUTON QUI OUVRE LA MODALE -->
+            <button id="open-legal-modal" class="btn" style="margin-left: 1rem; padding: 5px 10px; font-size: 0.95rem; font-weight: 500;">
+                Mentions Légales
+            </button>
+        </p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
